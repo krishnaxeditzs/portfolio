@@ -1,0 +1,9 @@
+# OS metadata
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Editor / tool caches
+.vscode/
+.freebuff/
+.cloud-attachments/

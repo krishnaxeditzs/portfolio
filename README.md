@@ -1,8 +1,11 @@
 # krishnaxeditzs — Video Editor Portfolio
 
-A personal portfolio website built to showcase my video editing journey, creative projects, and editing style as a beginner video editor learning cinematic storytelling and visual editing.
+A personal portfolio for Prashant Kumar Sahu (Krishna Sahu), a video editor
+working on reels, short-film studies and the Minecraft series Rise of Narsimha.
 
-The website focuses on a clean dark aesthetic with smooth interactions, subtle animations, custom cursor effects, and a modern portfolio layout.
+The site uses a deep-green and mint palette, an editorial type pairing
+(Instrument Sans with Instrument Serif italics) and a project gallery built
+around the real videos on the channel.
 
 ---
 
@@ -16,42 +19,33 @@ https://krishnaxeditzs.github.io/portfolio/
 
 ## Features
 
-* Custom animated cursor system
-* Smooth hover interactions
-* Cinematic dark UI design
-* Responsive layout for desktop and mobile
-* Video modal preview system
-* Sticky animated header
-* About section reveal animation
-* Project showcase cards
-* Services and skills section
-* Minimal modern portfolio structure
+- Responsive layout for desktop, tablet and mobile
+- Mobile navigation menu
+- Video modal for every project and the showreel
+- Project gallery linking to the actual YouTube uploads
+- Section reveal animation with reduced-motion support
+- Semantic, keyboard-accessible controls
 
 ---
 
 ## Tech Stack
 
-* HTML5
-* CSS3
-* JavaScript (Vanilla JS)
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
 
 ---
 
 ## Theme & Design
 
-This portfolio uses a custom color palette based on:
+The palette is built from four greens:
 
-* Black
-* Deep Green
-* Mint Green
+- Ink `#071411`
+- Deep `#285a48`
+- Green `#408a71`
+- Mint `#b0e4cc`
 
-The overall design style focuses on:
-
-* cinematic visuals
-* minimal UI
-* subtle glow effects
-* smooth transitions
-* modern creative portfolio feel
+Type is Instrument Sans for text and Instrument Serif italic for accents.
 
 ---
 
@@ -65,33 +59,30 @@ portfolio/
 ├── script.js
 │
 ├── images/
-│   ├── Logo.png
-│   ├── Project1.png
-│   ├── Project2.png
-│   ├── Project3.png
-│   └── my_image.jpg
+│   ├── hero-reel.webp
+│   ├── project-echoes.webp
+│   ├── project-narsimha.webp
+│   ├── project-reel.webp
+│   ├── project-bootcamp.webp
+│   ├── portrait.webp
+│   ├── icon.svg
+│   └── preview.jpg
 ```
+
+The original PNG/JPG artwork is kept alongside the optimised WebP files used by
+the page.
 
 ---
 
 ## About Me
 
-Hi, I'm Krishna Sahu (Prashant Kumar Sahu).
+I'm Krishna Sahu (Prashant Kumar Sahu).
 
-I'm currently learning video editing, cinematic storytelling, sound design, pacing, and creative visual flow while building projects and improving my editing skills through practice.
+I'm currently learning video editing, cinematic storytelling, sound design,
+pacing, and creative visual flow while building projects and improving my
+editing skills through practice.
 
 This portfolio is a part of my learning journey.
-
----
-
-## Future Improvements
-
-* More editing projects
-* Better motion graphics
-* Advanced transitions
-* Improved animations
-* Backend contact form
-* More cinematic interactions
 
 ---
 
@@ -107,6 +98,12 @@ Main Account:
 
 ```txt
 https://www.instagram.com/krishna.sahu.08/
+```
+
+YouTube:
+
+```txt
+https://www.youtube.com/@krishnaxeditzs
 ```
 
 ---

@@ -7,35 +7,28 @@
       content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     />
 
-    <title>krishnaxeditzs | Video Editor Portfolio</title>
+    <title>krishnaxeditzs — Video Editor Portfolio</title>
 
-    <script>
-      if (
-        window.matchMedia("(hover: none) and (pointer: coarse)").matches ||
-        (navigator.maxTouchPoints > 0 &&
-          window.matchMedia("(max-width: 1024px)").matches)
-      ) {
-        document.documentElement.classList.add("touch-device");
-      }
-    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
-    <link rel="icon" href="images/icon.svg" />
-    <link rel="preload" as="image" href="images/Logo.png" />
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="images/hero-reel.webp" />
 
-    <meta name="title" content="krishnaxeditzs | Video Editor Portfolio" />
     <meta
       name="description"
-      content="Portfolio of Prashant Kumar Sahu (Krishna Sahu) — beginner video editor exploring cinematic storytelling, reels, short films and creative visual editing."
+      content="Portfolio of Prashant Kumar Sahu (Krishna Sahu) — video editor working on reels, short-film studies and the Minecraft series Rise of Narsimha."
     />
     <meta name="theme-color" content="#091413" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:title"
-      content="krishnaxeditzs | Video Editor Portfolio"
-    />
+    <meta property="og:title" content="krishnaxeditzs — Video Editor Portfolio" />
     <meta
       property="og:description"
-      content="Cinematic editing portfolio featuring reels, short-form edits, storytelling practice and creative visual projects."
+      content="Reels, short-film studies and the Minecraft series Rise of Narsimha — editing work by Krishna Sahu."
     />
     <meta
       property="og:image"
@@ -49,11 +42,11 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="krishnaxeditzs | Video Editor Portfolio"
+      content="krishnaxeditzs — Video Editor Portfolio"
     />
     <meta
       name="twitter:description"
-      content="Cinematic editing portfolio featuring reels, storytelling and creative editing practice projects."
+      content="Reels, short-film studies and the Minecraft series Rise of Narsimha — editing work by Krishna Sahu."
     />
     <meta
       name="twitter:image"
@@ -62,415 +55,556 @@
   </head>
 
   <body>
-    <div class="cursor" id="cursor"></div>
-    <div class="cursor-ring" id="cursorRing"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header">
-      <div class="container nav">
-        <a href="#" class="brand" data-cursor="heading">krishnaxeditzs</a>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a
+          class="brand"
+          href="#top"
+          data-to-top
+          aria-label="krishnaxeditzs, back to top"
+        >
+          <img
+            class="brand-mark"
+            src="images/icon.svg"
+            alt=""
+            width="31"
+            height="21"
+          />
+          <span>krishnaxeditzs</span>
+        </a>
 
-        <nav class="nav-links">
+        <nav class="nav" aria-label="Primary">
           <a href="#work">Work</a>
-          <a href="#services">Services</a>
+          <a href="#editing">Editing</a>
           <a href="#about">About</a>
           <a href="#youtube">YouTube</a>
           <a href="#contact">Contact</a>
         </nav>
 
-        <a href="mailto:krishnaxeditzs@gmail.com" class="nav-btn">Hire Me</a>
+        <a class="btn btn-mint header-cta" href="mailto:krishnaxeditzs@gmail.com"
+          >Email me</a
+        >
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          Menu
+        </button>
+      </div>
+
+      <div class="mobile-nav" id="mobileNav" hidden>
+        <nav class="container" aria-label="Mobile">
+          <a href="#work">Work</a>
+          <a href="#editing">Editing</a>
+          <a href="#about">About</a>
+          <a href="#youtube">YouTube</a>
+          <a href="#contact">Contact</a>
+          <a class="mobile-email" href="mailto:krishnaxeditzs@gmail.com"
+            >krishnaxeditzs@gmail.com</a
+          >
+        </nav>
       </div>
     </header>
 
-    <main>
-      <section class="hero section-padding">
+    <main id="main">
+      <section class="hero" aria-labelledby="heroTitle">
         <div class="container hero-grid">
-          <div class="hero-content">
-            <p class="mini-title">Video Editor • Reels • Cinematic Stories</p>
-
-            <div class="availability-badge">
-              <span></span>
-              Open for creative projects
-            </div>
-
-            <h1 data-cursor="heading">Editing visuals that hold attention.</h1>
-
-            <p class="hero-text" data-cursor="text">
-              Beginner video editor learning cinematic editing, storytelling and
-              creative visual flow through practice projects and consistent
-              experimentation.
+          <div class="hero-copy">
+            <p class="kicker">
+              Video editor — reels, short films, Minecraft series
             </p>
 
-            <div class="hero-buttons">
-              <a href="#work" class="btn primary-btn" data-cursor="mint"
-                >View My Work</a
-              >
-              <a href="mailto:krishnaxeditzs@gmai.com" class="btn ghost-btn"
-                >Contact Me</a
+            <h1 id="heroTitle">Edits that land <em>on the beat.</em></h1>
+
+            <p class="lede">
+              I’m Krishna Sahu. I cut vertical reels, short-film studies and a
+              Minecraft series called Rise of Narsimha — learning pacing, sound
+              and colour one project at a time.
+            </p>
+
+            <p class="availability">
+              <span class="dot" aria-hidden="true"></span>
+              Open to collaborations and editing work
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-mint" href="#work">See the work</a>
+              <a class="btn btn-ghost" href="mailto:krishnaxeditzs@gmail.com"
+                >Email me</a
               >
             </div>
           </div>
 
-          <div class="showreel-card">
-            <div
-              class="video-preview"
-              role="button"
-              tabindex="0"
-              aria-label="Open featured video"
-              onclick="openVideo('https://www.youtube.com/embed/LxF-CPgKEtc')"
+          <div class="reel">
+            <button
+              class="reel-media"
+              type="button"
+              data-video="https://www.youtube-nocookie.com/embed/LxF-CPgKEtc"
+              aria-label="Play the portfolio showreel"
             >
-              <div class="play-btn">▶</div>
-              <div class="preview-info">
-                <p>Featured Showreel</p>
-                <h3>Watch Portfolio Preview</h3>
-              </div>
-            </div>
+              <img
+                src="images/hero-reel.webp"
+                alt="Title frame with the krishnaxeditzs KE monogram"
+                width="1600"
+                height="900"
+                fetchpriority="high"
+              />
+              <span class="reel-caption">
+                <span class="play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <path d="M8 5.2v13.6L19.2 12Z" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="reel-text">
+                  <span class="reel-label">Showreel</span>
+                  <span class="reel-title">Portfolio preview</span>
+                </span>
+              </span>
+            </button>
           </div>
         </div>
       </section>
 
-      <section id="work" class="section-padding">
+      <section id="work" class="section" aria-labelledby="workTitle">
         <div class="container">
-          <div class="section-heading">
-            <p class="mini-title">Selected Work</p>
-            <h2 data-cursor="heading">Featured Projects</h2>
+          <div class="section-head" data-reveal>
+            <p class="kicker">Selected work</p>
+            <h2 id="workTitle">Four cuts, start to finish.</h2>
+            <p class="section-note">
+              A short-film study, a reel, a bootcamp exercise and a trailer for
+              my Minecraft series — the projects I’ve actually finished.
+            </p>
           </div>
 
-          <div class="project-grid">
-            <article class="project-card">
-              <div
-                class="project-thumb"
-                role="button"
-                tabindex="0"
-                aria-label="Open project video"
-                onclick="openVideo('https://www.youtube.com/embed/-dRDB3X81lQ')"
+          <div class="gallery">
+            <article class="project project--feature" data-reveal>
+              <button
+                class="thumb thumb--wide"
+                type="button"
+                data-video="https://www.youtube-nocookie.com/embed/-dRDB3X81lQ"
+                aria-label="Play Echoes of Silence"
               >
                 <img
-                  src="images/Project1.png"
-                  alt="Cinematic edit"
+                  src="images/project-echoes.webp"
+                  alt="Echoes of Silence title card"
+                  width="1919"
+                  height="634"
                   loading="lazy"
+                  decoding="async"
                 />
-              </div>
-              <div class="project-info">
-                <p class="mini-title">Practice Edit</p>
-                <h3>Short Film Style Edit</h3>
-                <p data-cursor="text">
-                  A personal practice project where I explored cinematic pacing,
-                  music timing and emotional scene flow.
+                <span class="thumb-play">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M8 5.2v13.6L19.2 12Z" fill="currentColor" />
+                  </svg>
+                  Play
+                </span>
+              </button>
+
+              <div class="project-body">
+                <div>
+                  <p class="eyebrow"><span>01</span> Short film study</p>
+                  <h3>Echoes of Silence</h3>
+                </div>
+                <p>
+                  A short-film style study cut around a quiet title sequence,
+                  held pauses and a score that carries the pacing.
                 </p>
               </div>
             </article>
 
-            <article class="project-card">
-              <div
-                class="project-thumb"
-                role="button"
-                tabindex="0"
-                aria-label="Open project video"
-                onclick="openVideo('https://www.youtube.com/embed/Mrjjy4MNqrY')"
-              >
-                <img src="images/Project3.png" alt="Reel edit" loading="lazy" />
-              </div>
-              <div class="project-info">
-                <p class="mini-title">Learning Project</p>
-                <h3>Reel Editing Practice</h3>
-                <p data-cursor="text">
-                  A short-form editing experiment focused on hooks, captions,
-                  rhythm and keeping the viewer engaged.
-                </p>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div
-                class="project-thumb"
-                role="button"
-                tabindex="0"
-                aria-label="Open project video"
-                onclick="openVideo('https://www.youtube.com/embed/sB_9Ooc5uV8')"
+            <article class="project" data-reveal>
+              <button
+                class="thumb"
+                type="button"
+                data-video="https://www.youtube-nocookie.com/embed/Mrjjy4MNqrY"
+                aria-label="Play the Atomic Habits reel"
               >
                 <img
-                  src="images/Project2.png"
-                  alt="Bootcamp edit"
+                  src="images/project-reel.webp"
+                  alt="Reel frame with the caption “it’s your identity”"
+                  width="1280"
+                  height="720"
                   loading="lazy"
+                  decoding="async"
                 />
-              </div>
-              <div class="project-info">
-                <p class="mini-title">Bootcamp Project</p>
-                <h3>Guided Editing Exercise</h3>
-                <p data-cursor="text">
-                  A practice edit created from provided footage to understand
-                  sequencing, sound design and cleaner visual flow.
+                <span class="thumb-play">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M8 5.2v13.6L19.2 12Z" fill="currentColor" />
+                  </svg>
+                  Play
+                </span>
+              </button>
+
+              <div class="project-body">
+                <p class="eyebrow"><span>02</span> Motivational reel</p>
+                <h3>Atomic Habits reel</h3>
+                <p>
+                  A vertical edit built for the feed — a hook in the first
+                  second, captions set on the beat and cuts that keep it moving.
                 </p>
               </div>
             </article>
 
-            <article class="project-card">
-              <div
-                  class="project-thumb"
-                  role="button"
-                  tabindex="0"
-                  aria-label="Open project video"
-                  onclick="openVideo('https://www.youtube.com/embed/WW9X43_Ks54')"
-                >
-                  <img
-                    src="images/Project4.png"
-                    alt="Rise Of Narsimha"
-                    loading="lazy"
-                  />
-                  </div>
-                  <div class="project-info">
-                    <p class="mini-title">Rise Of Narsimha - EP 1 - Trailer</p>
-                    <h3>A Minecraft Gun Movie Series</h3>
-                    <p data-cursor="text">
-                      A mysterious, engaging series watch it and think 
-                      What will Going to happen next ? Check the episode 1 also.
-                    </p>
-                  </div>
-                </article>
+            <article class="project" data-reveal>
+              <button
+                class="thumb"
+                type="button"
+                data-video="https://www.youtube-nocookie.com/embed/sB_9Ooc5uV8"
+                aria-label="Play the bootcamp project"
+              >
+                <img
+                  src="images/project-bootcamp.webp"
+                  alt="Thank-you graphic from the two-day video editing bootcamp"
+                  width="1536"
+                  height="1024"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="thumb-play">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M8 5.2v13.6L19.2 12Z" fill="currentColor" />
+                  </svg>
+                  Play
+                </span>
+              </button>
+
+              <div class="project-body">
+                <p class="eyebrow"><span>03</span> Bootcamp exercise</p>
+                <h3>Bootcamp Project</h3>
+                <p>
+                  A practice edit made from footage provided during a two-day
+                  editing bootcamp — sequencing, sound design and cleaner
+                  visual flow.
+                </p>
               </div>
-            </div>
-          </section>
-      <section id="services" class="section-padding">
-        <div class="container">
-          <div class="section-heading">
-            <p class="mini-title">Currently Exploring</p>
-            <h2 data-cursor="heading">Editing Styles & Skills</h2>
+            </article>
+
+            <article class="project" data-reveal>
+              <button
+                class="thumb"
+                type="button"
+                data-video="https://www.youtube-nocookie.com/embed/WW9X43_Ks54"
+                aria-label="Play the Rise of Narsimha episode one trailer"
+              >
+                <img
+                  src="images/project-narsimha.webp"
+                  alt="A giant stone lion above a Minecraft landscape"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="thumb-play">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M8 5.2v13.6L19.2 12Z" fill="currentColor" />
+                  </svg>
+                  Play
+                </span>
+              </button>
+
+              <div class="project-body">
+                <p class="eyebrow"><span>04</span> Minecraft series</p>
+                <h3>Rise of Narsimha — trailer</h3>
+                <p>
+                  The episode one trailer for my Minecraft gun-movie series:
+                  slow reveals, hit-synced sound and a cliffhanger that sets up
+                  what comes next.
+                </p>
+              </div>
+            </article>
           </div>
 
-          <div class="service-grid">
-            <div class="service-card">
-              <span>
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                >
-                  <circle cx="6" cy="7" r="3"></circle>
-                  <circle cx="6" cy="17" r="3"></circle>
-                  <path d="M8.5 8.5 20 20"></path>
-                  <path d="M8.5 15.5 20 4"></path>
-                </svg>
-              </span>
-              <h3>Reels & Shorts</h3>
-              <p data-cursor="text">
-                Practicing engaging short-form edits with pacing, captions,
-                transitions and music synchronization.
+          <figure class="edit-study" data-reveal>
+            <div class="edit-study-head">
+              <p class="kicker">Behind the edit</p>
+              <h3>Episode 1, end to end.</h3>
+              <p>
+                The master timeline for Rise of Narsimha — Episode 1. One
+                sequence, one hour and seventeen minutes: picture cut across
+                V1–V3, dialogue, effects and two music beds on A1–A5, and 252
+                subtitle clips on ST1.
               </p>
+              <p>
+                This is the working Resolve project at 15% zoom, not a mock-up.
+                Open it to see how the whole episode is actually assembled.
+              </p>
+
+              <dl class="edit-study-specs">
+                <div>
+                  <dt>Timeline</dt>
+                  <dd>1:17:52:04</dd>
+                </div>
+                <div>
+                  <dt>Subtitles</dt>
+                  <dd>252 clips</dd>
+                </div>
+                <div>
+                  <dt>Tracks</dt>
+                  <dd>V1–V3 · A1–A5</dd>
+                </div>
+                <div>
+                  <dt>Software</dt>
+                  <dd>DaVinci Resolve 21</dd>
+                </div>
+              </dl>
+
+              <button
+                class="edit-study-trailer"
+                type="button"
+                data-video="https://www.youtube-nocookie.com/embed/WW9X43_Ks54"
+              >
+                Watch the Episode 1 trailer <span aria-hidden="true">↗</span>
+              </button>
             </div>
 
-            <div class="service-card">
-              <span>
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
+            <div class="edit-study-plate">
+              <button
+                class="timeline-shot"
+                type="button"
+                data-shot
+                aria-label="Enlarge the Rise of Narsimha Episode 1 timeline screenshot"
+              >
+                <img
+                  src="images/timeline-ron.webp"
+                  alt="DaVinci Resolve master timeline for Rise of Narsimha Episode 1: a dense band of 252 subtitle clips above three video tracks and five audio tracks of dialogue, sound effects and music"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="timeline-shot-label"
+                  >Enlarge <span aria-hidden="true">⤢</span></span
                 >
-                  <path
-                    d="M22 12s0-4-1-5-5-1-9-1-8 0-9 1-1 5-1 5 0 4 1 5 5 1 9 1 8 0 9-1 1-5 1-5Z"
-                  />
-                  <path d="m10 9 5 3-5 3V9Z" />
-                </svg>
-              </span>
-              <h3>YouTube Editing</h3>
-              <p data-cursor="text">
-                Learning long-form editing structure, smooth sequencing and
-                viewer retention techniques.
-              </p>
+              </button>
+              <figcaption>
+                Rise of Narsimha — Full Episode 1, cut in DaVinci Resolve.
+                Timeline end 1:17:52:04.
+              </figcaption>
             </div>
+          </figure>
+        </div>
+      </section>
 
-            <div class="service-card">
-              <span>
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                >
-                  <rect x="3" y="5" width="18" height="14" rx="2" />
-                  <path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4" />
-                </svg>
-              </span>
-              <h3>Cinematic Editing</h3>
-              <p data-cursor="text">
-                Exploring cinematic storytelling, emotional pacing, sound design
-                and visual mood creation.
-              </p>
-            </div>
+      <section id="editing" class="section" aria-labelledby="editingTitle">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="kicker">What I edit</p>
+            <h2 id="editingTitle">Formats &amp; craft.</h2>
+            <p class="section-note">
+              Four things I keep coming back to, and what I’m working on inside
+              each of them.
+            </p>
+          </div>
 
-            <div class="service-card">
-              <span>
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                >
-                  <path
-                    d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"
-                  />
-                  <path
-                    d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"
-                  />
-                </svg>
-              </span>
-              <h3>Motion & Visuals</h3>
-              <p data-cursor="text">
-                Experimenting with text animation, visual effects and creative
-                motion-based editing styles.
+          <ol class="styles">
+            <li data-reveal>
+              <span class="num">01</span>
+              <h3>Reels &amp; shorts</h3>
+              <p>
+                Vertical cuts with a hook in the first second, captions that sit
+                on the beat and pacing that holds to the last frame.
               </p>
-            </div>
+            </li>
+            <li data-reveal>
+              <span class="num">02</span>
+              <h3>Long-form &amp; YouTube</h3>
+              <p>
+                Sequencing, B-roll and retention: cutting a longer video so the
+                story keeps moving between the highlights.
+              </p>
+            </li>
+            <li data-reveal>
+              <span class="num">03</span>
+              <h3>Cinematic storytelling</h3>
+              <p>
+                Scene flow, silence and sound design — building mood before the
+                payoff instead of cutting to fill time.
+              </p>
+            </li>
+            <li data-reveal>
+              <span class="num">04</span>
+              <h3>Motion &amp; titles</h3>
+              <p>
+                Animated captions, title cards and light visual effects that
+                support the cut rather than decorate it.
+              </p>
+            </li>
+          </ol>
+
+          <div class="toolkit" data-reveal>
+            <span class="tool">DaVinci Resolve</span>
+            <p>
+              Everything is cut, graded and mixed in Resolve. I’m currently
+              sharpening sound design, colour grading and motion graphics.
+            </p>
           </div>
         </div>
       </section>
 
-      <section class="section-padding">
-        <div class="container learning-card">
+      <section id="about" class="section" aria-labelledby="aboutTitle">
+        <div class="container about">
+          <figure class="portrait" data-reveal>
+            <img
+              src="images/portrait.webp"
+              alt="Prashant Kumar Sahu, also known online as Krishna Sahu"
+              width="900"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+
+          <div class="about-copy">
+            <p class="kicker">About</p>
+            <h2 id="aboutTitle">Prashant Kumar Sahu — <em>Krishna</em> online.</h2>
+            <p>
+              I edit in DaVinci Resolve and post as krishnaxeditzs. Most of what
+              is on this page started as practice: a reel, a bootcamp exercise,
+              a trailer for a series I’m building.
+            </p>
+            <p>
+              I’m early in this, still experimenting with pacing, sound and
+              colour. What I can offer is attention to the cut and a clear
+              answer about whether I’m the right editor for a project.
+            </p>
+
+            <ul class="tags" aria-label="Skills">
+              <li>DaVinci Resolve</li>
+              <li>Reels editing</li>
+              <li>Sound design</li>
+              <li>Colour grading</li>
+              <li>Subtitles</li>
+              <li>Storytelling</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="youtube" class="section section--tight">
+        <div class="container yt" data-reveal>
           <div>
-            <p class="mini-title">Currently Learning</p>
-            <h2 data-cursor="heading">Building my editing foundation.</h2>
+            <p class="kicker">On YouTube</p>
+            <h2>More edits land on YouTube.</h2>
+            <p class="section-note">
+              Episode trailers, game-driven edits and whatever I’m testing next
+              — posted as I finish it.
+            </p>
           </div>
 
-          <div class="learning-list">
-            <span>Storytelling</span>
-            <span>Sound Design</span>
-            <span>Color Grading</span>
-            <span>Motion Graphics</span>
-            <span>Reel Pacing</span>
-            <span>Visual Flow</span>
-          </div>
+          <a
+            class="yt-link"
+            href="https://www.youtube.com/@krishnaxeditzs"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            youtube.com/@krishnaxeditzs <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </section>
 
-      <section class="section-padding">
-        <div class="container software-card">
-          <p class="mini-title">Editing Software</p>
-          <h2 data-cursor="heading">Tools I use.</h2>
-
-          <div class="software-pills">
-            <span data-cursor="mint">DaVinci Resolve</span>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="section-padding">
-        <div class="container about-card">
-          <div class="about-image"></div>
-
-          <div class="about-content">
-            <p class="mini-title">About Me</p>
-
-            <p data-cursor="text">
-              Hi, I’m Prashant Kumar Sahu, also known as Krishna Sahu. I’m a
-              passionate beginner video editor focused on creating cinematic and
-              engaging edits for reels, short films and social media content.
-            </p>
-
-            <p data-cursor="text">
-              I’m currently improving my skills in storytelling, sound design,
-              pacing, transitions and color grading while building my creative
-              portfolio through personal projects and practice edits.
-            </p>
-
-            <p data-cursor="text">
-              My goal is to create edits that feel clean, emotional and visually
-              impactful.
-            </p>
-
-            <div class="skills">
-              <span>DaVinci Resolve</span>
-              <span>Reels Editing</span>
-              <span>Sound Design</span>
-              <span>Color Grading</span>
-              <span>Subtitles</span>
-              <span>Storytelling</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      
-      <section id="youtube" class="section-padding">
+      <section id="contact" class="section" aria-labelledby="contactTitle">
         <div class="container">
-          <div class="contact-card youtube-card-section">
-            <p class="mini-title">YouTube</p>
-            <h2 data-cursor="heading">Follow my editing journey on YouTube.</h2>
-            <p class="hero-text" style="margin:18px auto 0;max-width:720px;">
-              Watch gameplay series, cinematic edits, behind-the-scenes content and creative experiments on my official channel.
+          <div class="contact-panel" data-reveal>
+            <p class="kicker">Contact</p>
+            <h2 id="contactTitle">Have an edit in mind?</h2>
+            <p class="panel-text">
+              Tell me what you’re making and I’ll tell you honestly whether I’m
+              the right editor for it.
             </p>
-            <div class="contact-buttons">
-              <a href="https://www.youtube.com/@krishnaxeditzs"
-                 target="_blank"
-                 rel="noopener noreferrer"
-                 class="btn primary-btn">
-                 Visit YouTube Channel ↗
-              </a>
+
+            <div class="contact-actions">
+              <a class="btn btn-ink" href="mailto:krishnaxeditzs@gmail.com"
+                >krishnaxeditzs@gmail.com</a
+              >
+              <a
+                class="btn btn-outline-ink"
+                href="https://www.instagram.com/krishnaxeditzs/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Instagram — @krishnaxeditzs <span aria-hidden="true">↗</span></a
+              >
+              <a
+                class="btn btn-outline-ink"
+                href="https://www.instagram.com/krishna.sahu.08/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Personal — @krishna.sahu.08 <span aria-hidden="true">↗</span></a
+              >
             </div>
-          </div>
-        </div>
-      </section>
-
-<section id="contact" class="section-padding">
-        <div class="container contact-card">
-          <p class="mini-title">Let’s Work Together</p>
-
-          <h2 data-cursor="heading">
-            Open to creative projects, practice collaborations and editing
-            opportunities while growing my skills and experience as a video
-            editor.
-          </h2>
-
-          <div class="contact-buttons">
-            <a
-              href="mailto:krishnaxeditzs@gmail.com"
-              class="btn primary-btn"
-              data-cursor="mint"
-              >Email Me</a
-            >
-            <a
-              href="https://www.instagram.com/krishna.sahu.08/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn ghost-btn"
-              >Main Instagram</a
-            >
-            <a
-              href="https://www.instagram.com/krishnaxeditzs/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn ghost-btn"
-              >Editz Instagram</a
-            >
           </div>
         </div>
       </section>
     </main>
 
     <footer>
-      <p>© <span id="currentYear"></span> krishnaxeditzs — All Rights Reserved</p>
+      <div class="container footer-inner">
+        <p>© <span id="year">2026</span> krishnaxeditzs — Prashant Kumar Sahu</p>
+        <button class="to-top" type="button" data-to-top>
+          Back to top ↑
+        </button>
+      </div>
     </footer>
 
-    <div class="video-modal" id="videoModal">
-      <div class="modal-content">
-        <button
-          type="button"
-          class="close-btn"
-          aria-label="Close video"
-          onclick="closeVideo()"
-        >
-          ×
+    <div
+      class="modal"
+      id="videoModal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Video player"
+      hidden
+    >
+      <div class="modal-inner">
+        <button class="modal-close" id="modalClose" type="button">
+          Close ×
         </button>
-        <iframe
-          id="videoFrame"
-          src=""
-          title="Portfolio video player"
-          allow="autoplay; encrypted-media; picture-in-picture"
-          allowfullscreen
-        ></iframe>
+        <div class="modal-frame">
+          <iframe
+            id="videoFrame"
+            src=""
+            title="Portfolio video player"
+            allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+          ></iframe>
+        </div>
       </div>
     </div>
+
+    <div
+      class="lightbox"
+      id="shotModal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Rise of Narsimha Episode 1 timeline, enlarged"
+      data-zoom="fit"
+      hidden
+    >
+      <div class="lightbox-inner">
+        <div class="lightbox-tools">
+          <button class="modal-close" id="shotZoom" type="button">
+            Actual size
+          </button>
+          <button class="modal-close" id="shotClose" type="button">
+            Close ×
+          </button>
+        </div>
+        <div class="lightbox-scroll">
+          <img
+            src="images/timeline-ron.webp"
+            alt="Full-size DaVinci Resolve timeline for Rise of Narsimha Episode 1"
+            width="1600"
+            height="1000"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
 
     <script src="script.js" defer></script>
   </body>
